@@ -1,0 +1,13 @@
+{
+  "domain": "ph803w",
+  "name": "PH-803W pH and ORP sensor",
+  "codeowners": ["@dala318"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/dala318/python_ph803w",
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/dala318/python_ph803w/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

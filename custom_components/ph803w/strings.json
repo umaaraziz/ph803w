@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "PH-803W",
+        "description": "Enter the IP address of your PH-803W controller. It must be on the same network and already configured in its phone app.",
+        "data": {
+          "host": "IP address",
+          "port": "TCP port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect. Check the IP address and that the device is powered on.",
+      "invalid_auth": "The device rejected the login. Try restarting the device to refresh its passcode, then retry.",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This PH-803W is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ph": { "name": "pH" },
+      "orp": { "name": "ORP" }
+    },
+    "binary_sensor": {
+      "in_water": { "name": "Probe in water" },
+      "ph_on": { "name": "pH dosing" },
+      "orp_on": { "name": "ORP dosing" }
+    }
+  }
+}

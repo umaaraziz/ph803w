@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "PH-803W",
+        "description": "Gib die IP-Adresse deines PH-803W-Controllers ein. Das Gerät muss im selben Netzwerk sein und bereits in der Hersteller-App eingerichtet sein.",
+        "data": {
+          "host": "IP-Adresse",
+          "port": "TCP-Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung fehlgeschlagen. Prüfe die IP-Adresse und ob das Gerät eingeschaltet ist.",
+      "invalid_auth": "Das Gerät hat die Anmeldung abgelehnt. Starte das Gerät neu, um den Passcode zu erneuern, und versuche es erneut.",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "abort": {
+      "already_configured": "Dieser PH-803W ist bereits eingerichtet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ph": { "name": "pH" },
+      "orp": { "name": "ORP" }
+    },
+    "binary_sensor": {
+      "in_water": { "name": "Sonde im Wasser" },
+      "ph_on": { "name": "pH-Dosierung" },
+      "orp_on": { "name": "ORP-Dosierung" }
+    }
+  }
+}
